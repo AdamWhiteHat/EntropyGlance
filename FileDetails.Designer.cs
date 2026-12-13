@@ -5,7 +5,7 @@
         /// <summary>
         /// Required designer variable.
         /// </summary>
-        private System.ComponentModel.IContainer components = null;
+        private System.ComponentModel.IContainer components = null;        
 
         /// <summary>
         /// Clean up any resources being used.
@@ -36,44 +36,37 @@
             // 
             // chart1
             // 
+            chartArea1.AxisX.IsMarginVisible = false;
             chartArea1.AxisX.LineColor = System.Drawing.Color.LightGray;
             chartArea1.AxisX.MajorGrid.LineColor = System.Drawing.Color.LightGray;
             chartArea1.AxisX.MajorTickMark.LineColor = System.Drawing.Color.LightGray;
+            chartArea1.AxisX.Minimum = 0D;
             chartArea1.AxisX.MinorGrid.LineColor = System.Drawing.Color.LightGray;
             chartArea1.AxisX.MinorTickMark.LineColor = System.Drawing.Color.LightGray;
-            chartArea1.AxisX2.LineColor = System.Drawing.Color.LightGray;
-            chartArea1.AxisX2.MajorGrid.LineColor = System.Drawing.Color.LightGray;
-            chartArea1.AxisX2.MajorTickMark.LineColor = System.Drawing.Color.LightGray;
-            chartArea1.AxisX2.MinorGrid.LineColor = System.Drawing.Color.LightGray;
-            chartArea1.AxisX2.MinorTickMark.LineColor = System.Drawing.Color.LightGray;
             chartArea1.AxisY.LineColor = System.Drawing.Color.LightGray;
             chartArea1.AxisY.MajorGrid.LineColor = System.Drawing.Color.LightGray;
             chartArea1.AxisY.MajorTickMark.LineColor = System.Drawing.Color.LightGray;
+            chartArea1.AxisY.Maximum = 100D;
+            chartArea1.AxisY.Minimum = 0D;
             chartArea1.AxisY.MinorGrid.LineColor = System.Drawing.Color.LightGray;
             chartArea1.AxisY.MinorTickMark.LineColor = System.Drawing.Color.LightGray;
-            chartArea1.AxisY2.LineColor = System.Drawing.Color.LightGray;
-            chartArea1.AxisY2.MajorGrid.LineColor = System.Drawing.Color.LightGray;
-            chartArea1.AxisY2.MajorTickMark.LineColor = System.Drawing.Color.LightGray;
-            chartArea1.AxisY2.MinorGrid.LineColor = System.Drawing.Color.LightGray;
-            chartArea1.AxisY2.MinorTickMark.LineColor = System.Drawing.Color.LightGray;
-            chartArea1.BorderColor = System.Drawing.Color.LightGray;
             chartArea1.CursorX.LineColor = System.Drawing.Color.Black;
             chartArea1.CursorY.LineColor = System.Drawing.Color.Black;
             chartArea1.Name = "ChartArea1";
             this.chart1.ChartAreas.Add(chartArea1);
             this.chart1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.chart1.Location = new System.Drawing.Point(0, 0);
+            this.chart1.Margin = new System.Windows.Forms.Padding(0);
             this.chart1.Name = "chart1";
             this.chart1.Palette = System.Windows.Forms.DataVisualization.Charting.ChartColorPalette.Excel;
             series1.ChartArea = "ChartArea1";
             series1.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.StepLine;
             series1.CustomProperties = "EmptyPointValue=Zero";
+            series1.IsXValueIndexed = true;
             series1.Name = "Series1";
-            series1.YValuesPerPoint = 2;
             this.chart1.Series.Add(series1);
             this.chart1.Size = new System.Drawing.Size(815, 486);
             this.chart1.TabIndex = 0;
-            this.chart1.Text = "chart1";
             this.chart1.MouseClick += new System.Windows.Forms.MouseEventHandler(this.chart1_MouseClick);
             this.chart1.MouseMove += new System.Windows.Forms.MouseEventHandler(this.chart1_MouseMove);
             // 
